@@ -1,0 +1,9 @@
+# Site settings for the bhagavad-gita-verses repository (GitHub Pages).
+# This folder (docs/legal/public-pages/) is the exact set of files uploaded to that repository.
+# Steps: docs/legal/connect-theteenyapps-domain-to-github-pages-steps.md, step 9.
+title: The Bhagavad Gita - Verses
+description: Privacy Policy and Support for the iPhone app The Bhagavad Gita - Verses, by The Teeny Apps.
+theme: jekyll-theme-primer
+# Reason: the repository's README.md is for GitHub, not a page on the site.
+exclude:
+  - README.md
